@@ -5,6 +5,7 @@ pipeline {
         stage('build') {
             steps {
                 echo 'Hello Building Jenkins Applications ... '
+                echo "App Build Sccussfully"
             }
         }
 
