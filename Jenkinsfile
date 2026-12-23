@@ -4,8 +4,7 @@ pipeline {
     stages {
         stage('build') {
             steps {
-                echo 'Hello Building Jenkins Applications ... '
-                echo "App Build Sccussfully"
+               echo "building the applocation ..."
             }
         }
 
@@ -17,7 +16,7 @@ pipeline {
 
      stage('deploy') {
             steps {
-                echo 'Hello Deploy Jenkins Applications ... '
+                echo 'Hello Deploy Node application ... '
             }
         }
     }
